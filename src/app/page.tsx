@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 
 const looks = [
-  { id: 1, img: "/img-1.png", bg: "#E8E0D6" },
   { id: 2, img: "/img-7.png", bg: "#E8E0D6" },
   { id: 3, img: "/img-3.png", bg: "#E8E0D6" },
   { id: 4, img: "/img-4.png", bg: "#E8E0D6" },
